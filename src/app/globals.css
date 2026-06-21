@@ -1,0 +1,68 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 33 100% 97%; /* #FFF8F0 Cream */
+    --foreground: 344 100% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 344 100% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 344 100% 10%;
+    --primary: 344 100% 68%; /* #FF5E8A Rose */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 270 56% 79%; /* #C9A7EB Soft Purple */
+    --secondary-foreground: 344 100% 10%;
+    --muted: 33 100% 90%;
+    --muted-foreground: 344 20% 40%;
+    --accent: 334 100% 73%; /* #FF7EB6 Pink */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 344 20% 90%;
+    --input: 344 20% 90%;
+    --ring: 344 100% 68%;
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body overflow-x-hidden;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-dark {
+  background: rgba(255, 94, 138, 0.1);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.floating-heart {
+  position: absolute;
+  pointer-events: none;
+  animation: heart-float 6s linear infinite;
+  opacity: 0.6;
+}
+
+@keyframes heart-float {
+  0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+  10% { opacity: 0.6; }
+  90% { opacity: 0.6; }
+  100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+}

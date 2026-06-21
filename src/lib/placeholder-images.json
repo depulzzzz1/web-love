@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Romantic walk in the park",
+      "imageUrl": "https://picsum.photos/seed/love1/600/800",
+      "imageHint": "romantic couple"
+    },
+    {
+      "id": "2",
+      "description": "Our first dinner together",
+      "imageUrl": "https://picsum.photos/seed/love2/600/800",
+      "imageHint": "candlelight dinner"
+    },
+    {
+      "id": "3",
+      "description": "The day we met",
+      "imageUrl": "https://picsum.photos/seed/love3/600/800",
+      "imageHint": "sunset lovers"
+    },
+    {
+      "id": "4",
+      "description": "Beach sunset memories",
+      "imageUrl": "https://picsum.photos/seed/love4/600/800",
+      "imageHint": "beach romance"
+    },
+    {
+      "id": "5",
+      "description": "A quiet moment together",
+      "imageUrl": "https://picsum.photos/seed/love5/600/800",
+      "imageHint": "couple cozy"
+    },
+    {
+      "id": "6",
+      "description": "Laughing together",
+      "imageUrl": "https://picsum.photos/seed/love6/600/800",
+      "imageHint": "happy couple"
+    }
+  ]
+}
